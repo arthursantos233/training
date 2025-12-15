@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DayTraining - Treinos Detalhados</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <!-- Cabeçalho -->
+        <header class="header">
+            <div class="logo-container">
+                <h1 class="logo"><i class="fas fa-dumbbell"></i> DayTraining</h1>
+                <p class="tagline">Sua rotina de treinos organizada</p>
+            </div>
+            <nav class="main-nav">
+                <ul>
+                    <li><a href="index.html"><i class="fas fa-calendar-alt"></i> Calendário</a></li>
+                    <li><a href="treinos.html" class="active"><i class="fas fa-dumbbell"></i> Treinos Detalhados</a></li>
+                    <li><a href="#"><i class="fas fa-chart-line"></i> Progresso</a></li>
+                    <li><a href="#"><i class="fas fa-user"></i> Perfil</a></li>
+                </ul>
+            </nav>
+        </header>
+
+        <!-- Conteúdo Principal -->
+        <main class="main-content">
+            <div class="training-detail-container">
+                <!-- Seletor de Treino -->
+                <section class="training-selector card">
+                    <div class="section-header">
+                        <h2><i class="fas fa-dumbbell"></i> Selecione o Treino</h2>
+                    </div>
+                    <div class="training-options">
+                        <button class="training-option-btn active" data-training="a">
+                            <h3>Treino A</h3>
+                            <p>Peito + Tríceps + Ombro</p>
+                            <span class="training-badge treino-a-bg">Segunda e Quinta</span>
+                        </button>
+                        <button class="training-option-btn" data-training="b">
+                            <h3>Treino B</h3>
+                            <p>Costas + Bíceps</p>
+                            <span class="training-badge treino-b-bg">Terça e Sexta</span>
+                        </button>
+                        <button class="training-option-btn" data-training="c">
+                            <h3>Treino C</h3>
+                            <p>Pernas + Abdômen</p>
+                            <span class="training-badge treino-c-bg">Quarta</span>
+                        </button>
+                    </div>
+                </section>
+
+                <!-- Detalhes do Treino A -->
+                <section class="training-details card" id="training-a">
+                    <div class="section-header">
+                        <h2><i class="fas fa-dumbbell"></i> Treino A - Peito + Tríceps + Ombro</h2>
+                        <div class="training-info">
+                            <span class="training-schedule"><i class="fas fa-calendar"></i> Segunda e Quinta (com cargas maiores)</span>
+                            <span class="training-duration"><i class="fas fa-clock"></i> Aprox. 60-75 minutos</span>
+                        </div>
+                    </div>
+
+                    <div class="training-table-container">
+                        <table class="training-table">
+                            <thead>
+                                <tr>
+                                    <th>Exercício</th>
+                                    <th>Séries x Reps</th>
+                                    <th>Peso Sugerido</th>
+                                    <th>Concluído</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td>Supino reto</td>
+                                    <td>4x 6–10</td>
+                                    <td><input type="text" class="weight-input" placeholder="Ex: 40kg"></td>
+                                    <td><input type="checkbox" class="exercise-checkbox"></td>
+                                </tr>
+                                <tr>
+                                    <td>Supino inclinado</td>
+                                    <td>3x 6–10</td>
+                                    <td><input type="text" class="weight-input" placeholder="Ex: 35kg"></td>
+                                    <td><input type="checkbox" class="exercise-checkbox"></td>
+                                </tr>
+                                <tr>
+                                    <td>Crucifixo na máquina ou halter</td>
+                                    <td>3x 10–12</td>
+                                    <td><input type="text" class="weight-input" placeholder="Ex: 12kg"></td>
+                                    <td><input type="checkbox" class="exercise-checkbox"></td>
+                                </tr>
+                                <tr>
+                                    <td>Desenvolvimento militar</td>
+                                    <td>4x 6–10</td>
+                                    <td><input type="text" class="weight-input" placeholder="Ex: 30kg"></td>
+                                    <td><input type="checkbox" class="exercise-checkbox"></td>
+                                </tr>
+                                <tr>
+                                    <td>Elevação lateral</td>
+                                    <td>3x 10–12</td>
+                                    <td><input type="text" class="weight-input" placeholder="Ex: 8kg"></td>
+                                    <td><input type="checkbox" class="exercise-checkbox"></td>
+                                </tr>
+                                <tr>
+                                    <td>Tríceps corda</td>
+                                    <td>3x 8–12</td>
+                                    <td><input type="text" class="weight-input" placeholder="Ex: 20kg"></td>
+                                    <td><input type="checkbox" class="exercise-checkbox"></td>
+                                </tr>
+                                <tr>
+                                    <td>Tríceps banco</td>
+                                    <td>3x 8–12</td>
+                                    <td><input type="text" class="weight-input" placeholder="Ex: 15kg"></td>
+                                    <td><input type="checkbox" class="exercise-checkbox"></td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+
+                    <div class="training-actions">
+                        <button class="btn btn-primary" id="save-training-a">
+                            <i class="fas fa-save"></i> Salvar Progresso do Treino
+                        </button>
+                        <button class="btn btn-secondary" id="reset-training-a">
+                            <i class="fas fa-redo"></i> Reiniciar Treino
+                        </button>
+                    </div>
+
+                    <div class="training-notes">
+                        <h3><i class="fas fa-sticky-note"></i> Notas do Treino</h3>
+                        <textarea placeholder="Anote suas observações, dificuldades, progressos..."></textarea>
+                    </div>
+                </section>
+
+                <!-- Detalhes do Treino B -->
+                <section class="training-details card hidden" id="training-b">
+                    <div class="section-header">
+                        <h2><i class="fas fa-dumbbell"></i> Treino B - Costas + Bíceps</h2>
+                        <div class="training-info">
+                            <span class="training-schedule"><i class="fas fa-calendar"></i> Terça e Sexta</span>
+                            <span class="training-duration"><i class="fas fa-clock"></i> Aprox. 60-70 minutos</span>
+                        </div>
+                    </div>
+
+                    <div class="training-table-container">
+                        <table class="training-table">
+                            <thead>
+                                <tr>
+                                    <th>Exercício</th>
+                                    <th>Séries x Reps</th>
+                                    <th>Peso Sugerido</th>
+                                    <th>Concluído</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td>Puxada na barra / lat pulldown</td>
+                                    <td>4x 6–10</td>
+                                    <td><input type="text" class="weight-input" placeholder="Ex: 50kg"></td>
+                                    <td><input type="checkbox" class="exercise-checkbox"></td>
+                                </tr>
+                                <tr>
+                                    <td>Remada curvada ou máquina</td>
+                                    <td>4x 6–10</td>
+                                    <td><input type="text" class="weight-input" placeholder="Ex: 40kg"></td>
+                                    <td><input type="checkbox" class="exercise-checkbox"></td>
+                                </tr>
+                                <tr>
+                                    <td>Remada baixa</td>
+                                    <td>3x 8–12</td>
+                                    <td><input type="text" class="weight-input" placeholder="Ex: 45kg"></td>
+                                    <td><input type="checkbox" class="exercise-checkbox"></td>
+                                </tr>
+                                <tr>
+                                    <td>Encolhimento (trapézio)</td>
+                                    <td>3x 10–12</td>
+                                    <td><input type="text" class="weight-input" placeholder="Ex: 30kg"></td>
+                                    <td><input type="checkbox" class="exercise-checkbox"></td>
+                                </tr>
+                                <tr>
+                                    <td>Rosca direta</td>
+                                    <td>3x 8–12</td>
+                                    <td><input type="text" class="weight-input" placeholder="Ex: 20kg"></td>
+                                    <td><input type="checkbox" class="exercise-checkbox"></td>
+                                </tr>
+                                <tr>
+                                    <td>Rosca alternada</td>
+                                    <td>3x 8–12</td>
+                                    <td><input type="text" class="weight-input" placeholder="Ex: 10kg"></td>
+                                    <td><input type="checkbox" class="exercise-checkbox"></td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+
+                    <div class="training-actions">
+                        <button class="btn btn-primary" id="save-training-b">
+                            <i class="fas fa-save"></i> Salvar Progresso do Treino
+                        </button>
+                        <button class="btn btn-secondary" id="reset-training-b">
+                            <i class="fas fa-redo"></i> Reiniciar Treino
+                        </button>
+                    </div>
+
+                    <div class="training-notes">
+                        <h3><i class="fas fa-sticky-note"></i> Notas do Treino</h3>
+                        <textarea placeholder="Anote suas observações, dificuldades, progressos..."></textarea>
+                    </div>
+                </section>
+
+                <!-- Detalhes do Treino C -->
+                <section class="training-details card hidden" id="training-c">
+                    <div class="section-header">
+                        <h2><i class="fas fa-dumbbell"></i> Treino C - Pernas + Abdômen</h2>
+                        <div class="training-info">
+                            <span class="training-schedule"><i class="fas fa-calendar"></i> Quarta</span>
+                            <span class="training-duration"><i class="fas fa-clock"></i> Aprox. 65-80 minutos</span>
+                        </div>
+                    </div>
+
+                    <div class="training-table-container">
+                        <table class="training-table">
+                            <thead>
+                                <tr>
+                                    <th>Exercício</th>
+                                    <th>Séries x Reps</th>
+                                    <th>Peso Sugerido</th>
+                                    <th>Concluído</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td>Agachamento livre</td>
+                                    <td>4x 6–10</td>
+                                    <td><input type="text" class="weight-input" placeholder="Ex: 60kg"></td>
+                                    <td><input type="checkbox" class="exercise-checkbox"></td>
+                                </tr>
+                                <tr>
+                                    <td>Leg press</td>
+                                    <td>4x 10–12</td>
+                                    <td><input type="text" class="weight-input" placeholder="Ex: 100kg"></td>
+                                    <td><input type="checkbox" class="exercise-checkbox"></td>
+                                </tr>
+                                <tr>
+                                    <td>Mesa flexora</td>
+                                    <td>3x 10–12</td>
+                                    <td><input type="text" class="weight-input" placeholder="Ex: 40kg"></td>
+                                    <td><input type="checkbox" class="exercise-checkbox"></td>
+                                </tr>
+                                <tr>
+                                    <td>Elevação de panturrilha</td>
+                                    <td>4x 12–15</td>
+                                    <td><input type="text" class="weight-input" placeholder="Ex: 50kg"></td>
+                                    <td><input type="checkbox" class="exercise-checkbox"></td>
+                                </tr>
+                                <tr>
+                                    <td>Abdominal infra + prancha</td>
+                                    <td>3 séries cada</td>
+                                    <td><input type="text" class="weight-input" placeholder="Ex: Peso corporal"></td>
+                                    <td><input type="checkbox" class="exercise-checkbox"></td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+
+                    <div class="training-actions">
+                        <button class="btn btn-primary" id="save-training-c">
+                            <i class="fas fa-save"></i> Salvar Progresso do Treino
+                        </button>
+                        <button class="btn btn-secondary" id="reset-training-c">
+                            <i class="fas fa-redo"></i> Reiniciar Treino
+                        </button>
+                    </div>
+
+                    <div class="training-notes">
+                        <h3><i class="fas fa-sticky-note"></i> Notas do Treino</h3>
+                        <textarea placeholder="Anote suas observações, dificuldades, progressos..."></textarea>
+                    </div>
+                </section>
+
+                <!-- Progresso do Mês -->
+                <section class="month-progress card">
+                    <div class="section

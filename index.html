@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DayTraining - Acompanhamento de Treinos</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <div class="container">
+        <!-- Cabeçalho -->
+        <header class="header">
+            <div class="logo-container">
+                <h1 class="logo"><i class="fas fa-dumbbell"></i> DayTraining</h1>
+                <p class="tagline">Sua rotina de treinos organizada</p>
+            </div>
+            <nav class="main-nav">
+                <ul>
+                    <li><a href="index.html" class="active"><i class="fas fa-calendar-alt"></i> Calendário</a></li>
+                    <li><a href="treinos.html"><i class="fas fa-dumbbell"></i> Treinos Detalhados</a></li>
+                    <li><a href="#"><i class="fas fa-chart-line"></i> Progresso</a></li>
+                    <li><a href="#"><i class="fas fa-user"></i> Perfil</a></li>
+                </ul>
+            </nav>
+        </header>
+
+        <!-- Conteúdo Principal -->
+        <main class="main-content">
+            <div class="dashboard">
+                <!-- Semana de Treinos -->
+                <section class="week-section card">
+                    <div class="section-header">
+                        <h2><i class="fas fa-calendar-week"></i> Semana de Treinos</h2>
+                        <p class="subtitle">Clique no dia para marcar como concluído</p>
+                        <div class="week-info">
+                            <span id="current-week"></span>
+                            <button class="btn btn-secondary" id="reset-week"><i class="fas fa-redo"></i> Reiniciar Semana</button>
+                        </div>
+                    </div>
+                    
+                    <div class="week-days">
+                        <!-- Os dias serão preenchidos por JavaScript -->
+                    </div>
+                </section>
+
+                <!-- Calendário -->
+                <section class="calendar-section card">
+                    <div class="section-header">
+                        <h2><i class="fas fa-calendar"></i> Calendário</h2>
+                        <div class="calendar-nav">
+                            <button id="prev-month"><i class="fas fa-chevron-left"></i></button>
+                            <h3 id="current-month"></h3>
+                            <button id="next-month"><i class="fas fa-chevron-right"></i></button>
+                        </div>
+                    </div>
+                    
+                    <div class="calendar">
+                        <div class="calendar-header">
+                            <div>Dom</div>
+                            <div>Seg</div>
+                            <div>Ter</div>
+                            <div>Qua</div>
+                            <div>Qui</div>
+                            <div>Sex</div>
+                            <div>Sáb</div>
+                        </div>
+                        <div class="calendar-days" id="calendar-days">
+                            <!-- Os dias do calendário serão preenchidos por JavaScript -->
+                        </div>
+                    </div>
+                    
+                    <div class="legends">
+                        <div class="legend-item">
+                            <span class="legend-color treino-a"></span>
+                            <span>Treino A</span>
+                        </div>
+                        <div class="legend-item">
+                            <span class="legend-color treino-b"></span>
+                            <span>Treino B</span>
+                        </div>
+                        <div class="legend-item">
+                            <span class="legend-color treino-c"></span>
+                            <span>Treino C</span>
+                        </div>
+                        <div class="legend-item">
+                            <span class="legend-color descanso"></span>
+                            <span>Descanso</span>
+                        </div>
+                        <div class="legend-item">
+                            <span class="legend-color completed"></span>
+                            <span>Concluído</span>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Próximos Treinos -->
+                <section class="next-trainings card">
+                    <div class="section-header">
+                        <h2><i class="fas fa-running"></i> Próximos Treinos</h2>
+                    </div>
+                    <div class="next-trainings-list">
+                        <!-- Próximos treinos serão preenchidos por JavaScript -->
+                    </div>
+                </section>
+
+                <!-- Estatísticas Rápidas -->
+                <section class="stats card">
+                    <div class="section-header">
+                        <h2><i class="fas fa-chart-pie"></i> Estatísticas da Semana</h2>
+                    </div>
+                    <div class="stats-grid">
+                        <div class="stat-item">
+                            <div class="stat-value" id="completed-count">0</div>
+                            <div class="stat-label">Treinos Concluídos</div>
+                        </div>
+                        <div class="stat-item">
+                            <div class="stat-value" id="remaining-count">6</div>
+                            <div class="stat-label">Treinos Restantes</div>
+                        </div>
+                        <div class="stat-item">
+                            <div class="stat-value" id="success-rate">0%</div>
+                            <div class="stat-label">Taxa de Conclusão</div>
+                        </div>
+                        <div class="stat-item">
+                            <div class="stat-value" id="current-streak">0</div>
+                            <div class="stat-label">Dias Consecutivos</div>
+                        </div>
+                    </div>
+                </section>
+            </div>
+        </main>
+
+        <!-- Footer -->
+        <footer class="footer">
+            <p>DayTraining &copy; 2023 - Sistema de acompanhamento de treinos</p>
+            <p class="footer-links">
+                <a href="#"><i class="fab fa-instagram"></i></a>
+                <a href="#"><i class="fab fa-youtube"></i></a>
+                <a href="#"><i class="fab fa-twitter"></i></a>
+            </p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
